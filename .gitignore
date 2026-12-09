@@ -1,0 +1,28 @@
+# Secrets - never commit
+.env
+*.env
+secrets.py
+
+# Model weights (share via GitHub Releases / Drive instead)
+*.pt
+*.pth
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Logs and runtime data
+aquaguard_logs/
+*.log
+*.csv
+
+# Documents that may contain credentials or personal details
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
