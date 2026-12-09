@@ -24,7 +24,7 @@ MODEL_HEALTH = r'E:\FYP\fish_farm\Models\Fish_Health_Goldfish.pt'
 PI_STREAM    = 'http://10.226.9.113:8080/?action=stream'
 ARDUINO_PORT = 'COM5'
 GMAIL_USER   = 'qudoosshaikh93@gmail.com'
-GMAIL_PASS   = 'jrnf uwmq ndml qkat'
+GMAIL_PASS   = ''
 ALERT_EMAIL  = 'qudoosshaikh93@gmail.com'
 
 TYPE_CONF    = 0.50
