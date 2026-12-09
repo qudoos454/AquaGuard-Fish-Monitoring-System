@@ -152,15 +152,6 @@ python3 raspberry_pi/pi_logger.py
 ```
 Logs are written to `~/aquaguard_logs/` (`sensors_YYYY-MM-DD.csv`, `events.csv`, `snapshots/`, `pi_logger.log`).
 
-## Limitations
-Stated honestly, as in the project report:
-- Tested in **short sessions** on **one laboratory-scale tank with one camera**; long-term reliability is not yet established.
-- Sensor readings were **not benchmarked against reference instruments**; the pH and turbidity probes need proper calibration and validation.
-- The health classifier was trained on goldfish images; the *sick* class has lower recall (0.642), and more dead-fish samples are needed.
-- The detector was evaluated at 640×640 but runs at 320×240 in the live system; the effect on accuracy was not measured.
-- Performance in real biofloc water (suspended flocs reduce image contrast) has not been verified.
-- Dissolved oxygen and ammonia, the most critical biofloc parameters, are not measured.
-
 ## Future work
 - Calibrate and validate sensors against a pH test kit, reference thermometer and lab turbidity meter; add dissolved-oxygen and ammonia sensors
 - Moving-average/median filtering of analogue readings to reduce false alarms
